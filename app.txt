@@ -3,3 +3,4 @@ this is my first line
 this is my second file
 this is my third line
 fourth is my line
+this is my 6th line
