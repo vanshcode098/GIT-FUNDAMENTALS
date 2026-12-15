@@ -3,3 +3,5 @@ second line of deploy.txt
  third line of deploy.txt
 fourth line in deploy.txt
 this is my 5th line
+this is my 6th line
+
